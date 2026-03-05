@@ -4,6 +4,7 @@ This is a simple web application that allows you to create a to-do list created 
 
 ## Getting Started
 
+checkout the live version (here)(https://tasks-do-list.netlify.app/)
 To run this application, follow these steps:
 
 1. Clone the repository:
@@ -36,4 +37,4 @@ If you want to contribute to this project, you can follow these steps:
 
 ## Contact Information
 
-For any inquiries, please contact the project maintainer at [dnyamai.dn@gmail.com]
+For any inquiries, please contact the project maintainer at [jeffmutembei203@gmail.com]
